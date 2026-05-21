@@ -92,14 +92,14 @@ export function Footer() {
             </h4>
             <div className="space-y-3 text-sm">
               <a
-                href="#"
+                href="/impressum"
                 className="flex items-center gap-1 text-primary-foreground/70 hover:text-accent transition-colors group"
               >
                 Impressum
                 <ArrowUpRight className="h-3 w-3 opacity-0 group-hover:opacity-100 transition-opacity" />
               </a>
               <a
-                href="#"
+                href="/datenschutz"
                 className="flex items-center gap-1 text-primary-foreground/70 hover:text-accent transition-colors group"
               >
                 Datenschutz
