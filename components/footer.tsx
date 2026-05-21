@@ -116,7 +116,9 @@ export function Footer() {
               © {new Date().getFullYear()} Dachdecker Flachdachbau Dibrani Erkheim — Alle Rechte vorbehalten
             </p>
             <p className="flex items-center gap-1">
-              Handwerk mit <span className="text-accent">Präzision</span>
+              Developed by <a href="https://clearline-ai.tech/" target="_blank" rel="noopener noreferrer" className="text-accent">
+                ClearLine Tech
+              </a>
             </p>
           </div>
         </div>
