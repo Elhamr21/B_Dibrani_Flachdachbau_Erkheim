@@ -1,5 +1,7 @@
 import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
+import { ArrowLeft } from "lucide-react"
+import Link from "next/link"
 
 export const metadata = {
   title: 'Datenschutz | Flachdachbau Dibrani Erkheim',
@@ -12,6 +14,10 @@ export default function Datenschutz() {
       <Navbar />
       <main className="min-h-screen bg-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+          <Link href="/" className="inline-flex items-center gap-2 text-accent hover:text-accent/80 transition-colors mb-8">
+            <ArrowLeft className="h-5 w-5" />
+            Zurück zur Startseite
+          </Link>
           <h1 className="text-4xl md:text-5xl font-bold mb-12 text-foreground">Datenschutzerklärung</h1>
           
           <div className="prose prose-invert max-w-none space-y-8 text-foreground/90">
